@@ -1,11 +1,10 @@
-# Promotion of Tilburg.ai
-## Screencasting
+# Screencasting
 One way to promote our articles on Tilburg.ai at Tilburg University is via screens that are in the different buildings around the University. There are screens that can display slides in three categories; in the Koopmans building, the sports center and other buildings. 
 
-### Koopmans building
+## Koopmans building
 
-### Sports center
+## Sports center
 The person to contact for screens in all other buildings is [S.S.Oldengarm@tilburguniversity.edu](mailto:S.S.Oldengarm@tilburguniversity.edu).
 
-### Other buildings 
+## Other buildings 
 The person to contact for screens in all other buildings is 
