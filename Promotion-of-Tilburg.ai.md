@@ -26,7 +26,7 @@ Banners can be installed at the library bridge. A few important things to consid
 - A banner spot on the footbridge can be reserved for a maximum of 2 consecutive weeks. 
 - Deliver the banner to Tias building, room T 315, one day prior to the reserved period. Come pick up the banner here again one day after the reserved period.
 - The dimensions of a banner are standard 4 meters wide and 1 meter high. 
-- A good site to buy a banner is at [drukwerkdeal.nl] (https://www.drukwerkdeal.nl/nl/producten/spandoeken/spandoeken-alle-materialen?gad_source=1&gclid=CjwKCAiAq4KuBhA6EiwArMAw1GEBPNqB-ipAv4hMOHx2YXUaXrWeiDEWuEqDBiDt3f_CaY98ywcVBRoCnogQAvD_BwE).
+- A good site to buy a banner is at [drukwerkdeal.nl](https://www.drukwerkdeal.nl/nl/producten/spandoeken/spandoeken-alle-materialen?gad_source=1&gclid=CjwKCAiAq4KuBhA6EiwArMAw1GEBPNqB-ipAv4hMOHx2YXUaXrWeiDEWuEqDBiDt3f_CaY98ywcVBRoCnogQAvD_BwE).
 - A standard template in powerpoint can be find at the [standard template file on Github for banners](https://github.com/KleinJonasUVT/tilburg.ai/blob/21f490ba4c04e30f9a40d2e9262738c4bd2fe85e/Promotion/Banner.pptx).
 - A banner can be requested via the [banner request form](https://tiu-prod.planoncloud.com/case/FWSTUD/RESW_003?35).
 - Detailed guidelines for this banner can be find at [Tilburg University Banner Request Guidelines](https://www.tilburguniversity.edu/sites/default/files/download/230921_Huisregels_Campuscommunicatie.pdf#page2).
