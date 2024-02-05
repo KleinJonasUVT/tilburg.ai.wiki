@@ -22,7 +22,10 @@ Slides for the screens in the Koopmans building need to be in the format as in t
 The person to contact for screens in all other buildings is 
 
 # Banners
-Banners can be installed at the library bridge. A banner spot on the footbridge can be reserved for a maximum of 2 consecutive weeks. 
-The dimensions of a banner are standard 4 meters wide and 1 meter high. A standard template in powerpoint can be find at the [standard template file on Github for banners](https://github.com/KleinJonasUVT/tilburg.ai/blob/21f490ba4c04e30f9a40d2e9262738c4bd2fe85e/Promotion/Banner.pptx).
-A banner can be requested via the [banner request form](https://tiu-prod.planoncloud.com/case/FWSTUD/RESW_003?35).
-Detailed guidelines for this banner can be find at [Tilburg University Banner Request Guidelines](https://www.tilburguniversity.edu/sites/default/files/download/230921_Huisregels_Campuscommunicatie.pdf#page2).
+Banners can be installed at the library bridge. A few important things to consider are:
+- A banner spot on the footbridge can be reserved for a maximum of 2 consecutive weeks. 
+- Deliver the banner to Tias building, room T 315, one day prior to the reserved period. Come pick up the banner here again one day after the reserved period.
+- The dimensions of a banner are standard 4 meters wide and 1 meter high. 
+- A standard template in powerpoint can be find at the [standard template file on Github for banners](https://github.com/KleinJonasUVT/tilburg.ai/blob/21f490ba4c04e30f9a40d2e9262738c4bd2fe85e/Promotion/Banner.pptx).
+- A banner can be requested via the [banner request form](https://tiu-prod.planoncloud.com/case/FWSTUD/RESW_003?35).
+- Detailed guidelines for this banner can be find at [Tilburg University Banner Request Guidelines](https://www.tilburguniversity.edu/sites/default/files/download/230921_Huisregels_Campuscommunicatie.pdf#page2).
