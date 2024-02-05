@@ -20,3 +20,6 @@ Slides for the screens in the Koopmans building need to be in the format as in t
 
 ## Other buildings 
 The person to contact for screens in all other buildings is 
+
+# Banners
+Banners can be installed at the library bridge. Guidelines for this banner can be find at [Tilburg University Banner Request Guidelines](https://www.tilburguniversity.edu/sites/default/files/download/230921_Huisregels_Campuscommunicatie.pdf#page2)
