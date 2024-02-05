@@ -16,7 +16,7 @@ plot(code)
 ## Sports center
 The person to contact for screens in the sports center is [S.S.Oldengarm@tilburguniversity.edu](mailto:S.S.Oldengarm@tilburguniversity.edu).
 
-Slides for the screens in the Koopmans building need to be in the format as in the [standard template file on Github for Sports Center](https://github.com/KleinJonasUVT/tilburg.ai/blob/298d76f1303b8e3788fe9b7c4dda4e7278ce6004/Promotion/Standard_template_SC.pptx)
+Slides for the screens in the Koopmans building need to be in the format as in the [standard template file on Github for Sports Center](https://github.com/KleinJonasUVT/tilburg.ai/blob/298d76f1303b8e3788fe9b7c4dda4e7278ce6004/Promotion/Standard_template_SC.pptx). You can either display two or three recent articles. Make sure to also include corresponding QR-codes as explained above!
 
 ## Other buildings 
 The person to contact for screens in all other buildings is 
