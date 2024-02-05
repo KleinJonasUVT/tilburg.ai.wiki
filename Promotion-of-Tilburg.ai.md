@@ -22,4 +22,7 @@ Slides for the screens in the Koopmans building need to be in the format as in t
 The person to contact for screens in all other buildings is 
 
 # Banners
-Banners can be installed at the library bridge. Guidelines for this banner can be find at [Tilburg University Banner Request Guidelines](https://www.tilburguniversity.edu/sites/default/files/download/230921_Huisregels_Campuscommunicatie.pdf#page2)
+Banners can be installed at the library bridge. A banner spot on the footbridge can be reserved for a maximum of 2 consecutive weeks. 
+The dimensions of a banner are standard 4 meters wide and 1 meter high. A standard template in powerpoint can be find at 
+A banner can be requested via the [banner request form](https://tiu-prod.planoncloud.com/case/FWSTUD/RESW_003?35).
+Detailed guidelines for this banner can be find at [Tilburg University Banner Request Guidelines](https://www.tilburguniversity.edu/sites/default/files/download/230921_Huisregels_Campuscommunicatie.pdf#page2).
