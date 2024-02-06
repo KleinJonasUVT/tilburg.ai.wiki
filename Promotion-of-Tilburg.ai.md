@@ -30,3 +30,6 @@ Banners can be installed at the library bridge. A few important things to consid
 - A standard template in powerpoint can be find at the [standard template file on Github for banners](https://github.com/KleinJonasUVT/tilburg.ai/blob/21f490ba4c04e30f9a40d2e9262738c4bd2fe85e/Promotion/Banner.pptx).
 - A banner can be requested via the [banner request form](https://tiu-prod.planoncloud.com/case/FWSTUD/RESW_003?35).
 - Detailed guidelines for this banner can be find at [Tilburg University Banner Request Guidelines](https://www.tilburguniversity.edu/sites/default/files/download/230921_Huisregels_Campuscommunicatie.pdf#page2).
+
+# Flyers
+Another way to promote Tilburg.AI is via flyers. A standard template for this can be found at the [standard template file on Github for flyers](https://github.com/KleinJonasUVT/tilburg.ai/blob/6a83b193eea474810bc8514e505f78b8aab64365/Promotion/Flyers.pptx)
