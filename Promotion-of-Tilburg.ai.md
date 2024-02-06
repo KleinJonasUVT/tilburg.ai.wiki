@@ -35,3 +35,5 @@ Banners can be installed at the library bridge. A few important things to consid
 Another way to promote Tilburg.AI is via flyers. A standard template for this can be found at the [standard template file on Github for flyers](https://github.com/KleinJonasUVT/tilburg.ai/blob/6a83b193eea474810bc8514e505f78b8aab64365/Promotion/Flyers.pptx)
 
 # Posting on the intranet
+
+# Promoting via study associations
